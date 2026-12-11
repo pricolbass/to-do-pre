@@ -13,11 +13,14 @@
         <form class="to-do__form">
           <input
             class="to-do__input"
+            type="text"
             name="task"
+            aria-label="Новая задача"
             placeholder="Следующее дело..."
           />
-          <button class="to-do__submit">Добавить</button>
+          <button class="to-do__submit" type="submit">Добавить</button>
         </form>
+        <p class="to-do__storage-status" role="status"></p>
         <ul class="to-do__list"></ul>
       </section>
     </main>
@@ -27,9 +30,9 @@
     <template id="to-do__item-template">
       <li class="to-do__item">
         <span class="to-do__item-text"></span>
-        <button class="to-do__item-button to-do__item-button_type_edit" aria-label="Редактировать"></button>
-        <button class="to-do__item-button to-do__item-button_type_duplicate" aria-label="Копировать"></button>
-        <button class="to-do__item-button to-do__item-button_type_delete" aria-label="Удалить"></button>
+        <button class="to-do__item-button to-do__item-button_type_edit" type="button" aria-label="Редактировать"></button>
+        <button class="to-do__item-button to-do__item-button_type_duplicate" type="button" aria-label="Копировать"></button>
+        <button class="to-do__item-button to-do__item-button_type_delete" type="button" aria-label="Удалить"></button>
       </li>
     </template>
 

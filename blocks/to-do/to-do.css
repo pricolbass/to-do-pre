@@ -8,3 +8,17 @@
   padding-inline-start: 25px;
   padding-inline-end: 25px;
 }
+
+.to-do__storage-status {
+  margin: 0;
+  color: #ffcc80;
+}
+
+.to-do__storage-status:not(:empty) {
+  margin-block-start: 16px;
+}
+
+.to-do :focus-visible {
+  outline: 2px solid #9de0ff;
+  outline-offset: 3px;
+}

@@ -1,5 +1,7 @@
 .to-do__item-text {
   flex-grow: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
   font-weight: 900;
   font-size: 24px;
   line-height: 29px;

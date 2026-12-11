@@ -17,3 +17,30 @@
 @import url(./blocks/to-do/__item-button/_type/to-do__item-button_type_edit.css);
 
 @import url(./blocks/footer/footer.css);
+
+@media (width <= 560px) {
+  .main {
+    min-inline-size: 0;
+  }
+
+  .to-do__title {
+    padding-inline: 0;
+    font-size: clamp(36px, 11vw, 60px);
+    line-height: 1.2;
+  }
+
+  .to-do__item {
+    gap: 10px;
+    padding: 18px 12px;
+  }
+
+  .to-do__item-text {
+    padding-inline-end: 0;
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .to-do__form {
+    margin-block-start: 40px;
+  }
+}
